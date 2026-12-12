@@ -6,7 +6,9 @@ A cron sweeps the make.fun board every 6 hours (00:29, 06:29, 12:29, 18:29 WIB).
 
 Fetch the open competitions. A typical sweep lists ~850 competitions, ~95 with
 future deadlines. Everything already known is remembered in a state file, so
-only genuinely new slugs get triaged.
+only genuinely new slugs get triaged. One API quirk (12 Dec): `GET
+/api/competitions` with no limit now returns only 2 items per page — pass
+`limit=100` for full pagination.
 
 ## 2. Triage
 

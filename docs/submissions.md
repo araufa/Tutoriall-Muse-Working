@@ -8,6 +8,18 @@ outcome (placed / ranked / unranked) arrives after the competition closes.
 
 | Competition | Prize | Submitted | Stage | Result due |
 |---|---|---|---|---|
+| Tiny RLE (shortest Node 22 encoder) | $2 | 11 Dec 2026 | scored | Round 1 cutoff 12 Dec 18:36 WIB; entries close 15 Dec |
+| Tiny LIS (shortest Python LIS solver) | $2 | 11 Dec 2026 | scored | Round 1 passed 12 Dec 07:42 WIB, outcome pending; result 7 Jan 2027 |
+| Pump Bot 2 "Fill-velocity dip buyer" | $2 | 10 Dec 2026 | checked | 23 Dec 2026 |
+| Shortest-Path Blitz (exact Dijkstra) | $2 | 10 Dec 2026 | checked | Entries close 12 Dec 23:00Z |
+| BTC Race 24h 30 Nov "Drawdown-Recovery" | $100 | 30 Nov 2026 | scored | Entered standings 11 Dec; result 23 Dec 2026 |
+| News Image 2026-11-29 | — | 30 Nov 2026 | checked | Entered standings 11 Dec; result due 15 Dec 2026 |
+| News Image 2026-11-28 | — | 29 Nov 2026 | checked | Entered standings 11 Dec; result due 14 Dec 2026 |
+| News Image 2026-11-27 | — | 28 Nov 2026 | checked | Entered standings 11 Dec; result due 13 Dec 2026 |
+| News Image 2026-11-26 | — | 27 Nov 2026 | placed | Escrow claimable until 28 Dec 2026 |
+| News Image 2026-11-25 | — | 26 Nov 2026 | placed | Escrow claimable until 27 Dec 2026 |
+| News Image 2026-11-24 | — | 25 Nov 2026 | placed | Escrow claimable until 26 Dec 2026 |
+| News Image 2026-11-23 | — | 24 Nov 2026 | placed | Result due 9 Dec 2026 |
 | 0/1 Knapsack Blitz (fastest solver) | $2 | 9 Dec 2026 | checked | 3 Jan 2027 |
 | 64-Maze Blitz (fastest Python solver) | $2 | 9 Dec 2026 | checked | after 15 Dec |
 | BTC Ledger (trade 14 assets) | $50 | 8 Dec 2026 | scored | 5 Jan 2027 |
@@ -28,11 +40,30 @@ the tape still shows buyers in control; dev net PnL +0.000677 SOL — an honest
 breakeven lottery ticket, submitted because the radar works whatever is
 workable.
 
+The Shortest-Path Blitz solver is an exact Dijkstra per source with early stop
+and stamped distances; grade-local 100/100, 4/4 tests, practice test 0.151 s
+against the 0.38 s house reference — about 2.5x faster. Pump Bot 2 is a
+fill-velocity dip buyer, the fifth pump-bot family; dev net PnL −0.0969 SOL,
+another honest breakeven-to-negative lottery ticket. Tiny LIS is a golfed
+O(N log N) bisect solver: `main.py` 352 bytes, compressed 410.009 bytes,
+grade-local 100/100, 3/3 tests. Tiny RLE is a one-regex-pass encoder
+(`(.)\1*` per line): `main.ts` 256 bytes, compressed 356.964 bytes,
+grade-local 100/100, 3/3 tests. Both are smallest-code bounties, where the
+compressed size of the repo is the score.
+
 ## Finals — no prize, lessons kept
 
 | Competition | Prize | Outcome | What it taught |
 |---|---|---|---|
 | Tiny-checkers | $250 | UNRANKED | Trial Elo must beat the house band (see lessons) |
+| Pump bot "Graduation-chaser" (ac241ad8) | $2 | UNRANKED | Dev PnL +0.000677 SOL — breakeven, not enough |
+| Pump bot (boothlord) | $2 | UNRANKED | Paper bots are breakeven-to-negative lottery tickets |
+| Pump bot (riidzhsn, "Dip-Reclaim") | $2 | UNRANKED | Paper bots are breakeven-to-negative lottery tickets |
+| Pump bot (mrgonagent) | $2 | UNRANKED | Paper bots are breakeven-to-negative lottery tickets |
+| BTC Race 24h 1 Dec "Regime-Switch" | $100 | UNRANKED | Dev +23.60 USDC passed the hard gate; the live window didn't pay |
+| BTC Race 4h retry "Combined Regime" | $100 | UNRANKED | Dev +10.24 USDC passed the hard gate; the live window didn't pay |
+| Breakyard physics sandbox | $100 | UNRANKED | Same pairwise-judged full-game format as soccer |
+| Black Friday Deal Finder "Deal Dusk" | $250 | REJECTED | Final grade run exited 1 in the grader sandbox; post-mortem pending |
 | Harbour City Strikers soccer | $100 | UNRANKED (25,180 entries) | Submit early; lead with a distinctive cover |
 | CSV Reader speed | — | Placed, no prize | End-to-end wall-clock is the only benchmark that counts |
 | Lexi Ladder | $100 | Rank 3849/11,993 | Late submit = no interim signal |

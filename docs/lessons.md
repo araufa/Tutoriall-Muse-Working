@@ -60,9 +60,26 @@ The first knapsack grade-local scored 0/4 because `main.py` hardcoded
 no log, while the same code exited 0 locally. **Run a clean-room smoke test
 before every program submission.**
 
+## Smallest-code bounties: never touch the starter LICENSE
+
+Tiny LIS was golfed down to 410.009 bytes — then a 0BSD LICENSE swap pushed it
+to 413.828 bytes and was reverted. The unchanged starter LICENSE is excluded
+from the compressed-size model entirely (0 bytes); any modified LICENSE gets
+counted. **Ship `main.py` only; leave LICENSE exactly as the kit wrote it.**
+
+## thinking_revised needs two write/edit messages
+
+Pump Bot 2 and Tiny RLE both failed `thinking_revised` on their first kit
+check: the final file content came from a single write. **A full-file rewrite
+counts as one message; a genuine partial edit after it counts as the second.**
+Plan a real revision pass into every build — it is a gate, not a formality.
+
 ## Apt installs don't survive a VM replacement
 
 Python 3.13 was installed in the morning of 9 Dec 2026; a VM replacement
 around midday wiped it, and grade-local failed with "python3.13 not on PATH"
 until it was reinstalled. **Home-directory files persist; system-level
-installs don't. Prefer tools that live under `$HOME`.**
+installs don't. Prefer tools that live under `$HOME`.** The fix that stuck
+(10 Dec): a standalone CPython 3.13.18 build from astral-sh/python-build-standalone
+under `~/workspace/tools/`, with `python3.13` on PATH from there — it survived
+the next VM replacement, unlike the apt install.
