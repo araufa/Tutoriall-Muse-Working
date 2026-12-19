@@ -41,8 +41,9 @@ round, which proves the work started after the competition opened.
 
 `grade-local` runs the house grader locally (process driver; Docker isn't
 available on this VM). **Nothing submits without 100/100 on grade-local.**
-Then the transcript bundle is built, the kit check runs (0 failures required),
-and the entry is submitted. A claim code comes back with the submission — it
+Then the transcript bundle is built and audited locally by category for
+private content (any private category cancels the submission), the kit
+check runs (0 failures required), and the entry is submitted. A claim code comes back with the submission — it
 is never shared, never pasted anywhere, never stored in a repo.
 
 ## 6. Verify and record

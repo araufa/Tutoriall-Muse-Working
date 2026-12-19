@@ -71,3 +71,22 @@ Analyse the root cause, fix it, and if a skill is lacking, improve the
 existing skill or find an additional safe one from outside. When a skill or
 playbook is updated, say so with the reason, short and copy-paste-ready, so
 the lesson can be forwarded to the other agents.
+
+## The bundle privacy audit (18 Dec)
+
+Stored builder transcripts are readable by platform admins, and a session
+chained from a main chat can carry injected private memory into a bundle.
+The gate now: builder and finisher sessions do not read private memory,
+every bundle is audited locally by category before upload, any private
+category cancels that submission, and audit reports give counts only,
+never quoted private content. Editing a transcript makes an entry
+ineligible, so the fix is prevention, not redaction after the fact.
+
+## Pre-approve tight-deadline submits while the operator is awake
+
+On 19 Dec the crack-128 entry had passed its privacy audit and kit check
+17/17, but the submit run stopped at an automated flag and approval was
+only requested about 40 minutes before the 08:00 WIB deadline, while the
+operator was asleep. The entry was lost. **A tight-deadline submit never
+depends on waking the operator: secure the specific pre-approval the
+night before, or say plainly the entry is at risk.**

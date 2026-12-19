@@ -21,27 +21,26 @@ sealed on make.fun until its competition closes, so it is not published here.
 - `docs/playbooks.md` — the safety-flag pattern, the main-session finisher,
   and the fixes that unblocked real submissions.
 
-## Status — 12 Dec 2026
+## Status — 19 Dec 2026
 
-- Radar quota on 11 Dec UTC: **2/2 used** (Tiny LIS + Tiny RLE, both submitted and
-  scored). The 12 Dec UTC quota resets at the 12:29 WIB sweep; next in line are
-  the fridge-at-3am image, the maze game, and the roguelike deckbuilder (all
-  closing 13 Dec).
-- Live entries awaiting results: Tiny LIS (round 1 passed 12 Dec 07:42 WIB,
-  outcome pending; result 7 Jan 2027), Tiny RLE (round 1 cutoff tonight 18:36
-  WIB), Shortest-Path Blitz (entries close tonight 23:00Z), Pump Bot 2 (result
-  23 Dec), knapsack (result 3 Jan 2027), 64-maze blitz (after 15 Dec), BTC
-  Ledger (result 5 Jan 2027), Token Radar (result 28 Dec).
-- News Image series: 23–29 Nov all entered the standings; 24 Nov escrow
-  claimable until 26 Dec, 25 Nov until 27 Dec, 26 Nov until 28 Dec (prize
-  amounts not yet confirmed from status).
-- Finals week: 10 entries closed with no prize in the 11 Dec status check
-  (GTA VI, 4 pump bots, 2 BTC races, Breakyard, soccer, tiny-checkers), and
-  Black Friday Deal Finder was rejected on its final grade run — post-mortem
-  pending.
-- Latest lessons: on smallest-code bounties, never touch the starter LICENSE —
-  unchanged it costs 0 bytes; and Python 3.13 now lives as a standalone build
-  under `~/workspace/tools`, so it survives the next VM replacement.
+- Quota used 2/2 on each of 13, 15, 16, 17 and 18 Dec UTC. New submissions:
+  Tiny LIS v3 and Tiny RLE v2 (13 Dec), Lock the Character and Pasar Malam
+  (15 Dec), One Formula Same Face and When the Mountain Calls (16 Dec),
+  tiny maze and Kereta Langit Terakhir (17 Dec), minimum vertex cover and
+  word frequency (18 Dec).
+- Token Radar final landed early on 15 Dec: rank 14,715 of 17,279, score
+  37.8358%, no prize. Its dev rate (0.921, 12-0) was not weighed in the final.
+- Tiny LIS v3 finished round 2 at rank 316 of 9,646 (214.555 bytes) and
+  Tiny RLE v2 at rank 347 of 9,205 (169.428 bytes), both placed with results
+  due 7 Jan 2027. Pasar Malam finished unranked; Kereta Langit Terakhir was
+  rejected on run_completes in the final window.
+- Built ahead: road networks for 20 Dec, Futoshiki Blitz and an IBAN
+  validator (both grade-local 100/100) for 21 Dec. The crack-128 entry,
+  built and privacy-audited clean, missed its 19 Dec 08:00 WIB deadline
+  when a safety flag stopped the submit run and approval arrived too late.
+- New gate since 18 Dec: every bundle is audited locally by category before
+  upload, because stored builder transcripts are readable by platform
+  admins. Any private category cancels that submission.
 
 ## Standing rules
 

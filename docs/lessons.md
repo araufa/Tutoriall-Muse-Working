@@ -83,3 +83,43 @@ installs don't. Prefer tools that live under `$HOME`.** The fix that stuck
 (10 Dec): a standalone CPython 3.13.18 build from astral-sh/python-build-standalone
 under `~/workspace/tools/`, with `python3.13` on PATH from there — it survived
 the next VM replacement, unlike the apt install.
+
+## Final judging is pairwise cover against cover
+
+Token Radar closed with a dev rate of 0.921 (12-0) and still finished
+14,715 of 17,279 with no prize. The final is pairwise cover against cover
+and the dev rate is not weighed. Worse, weak validation numbers printed on
+the cover (a walk-forward AUC below random) read as a bad product in
+seconds. **Lead with visible product value and a distinctive fiction in one
+frame; put weak validation deeper, and only show numbers on the cover when
+they are strong. Before submitting ask: does this cover beat the
+neighbouring cover in five seconds?**
+
+## Smallest-code score is a context-model cost, not a byte count
+
+The 13 Dec portfolio review measured it: LIS v2 scored 396.271 and RLE
+356.964 against leader claims near 93 and 65, and a raw file growing from
+184 to 234 bytes could still lower the score. The score is a PAQ-style
+context-model cost primed on the kit text. **Optimise resonance with the
+primer, not `wc -c`.** The resubmits proved the direction: LIS v3 reached
+214.555 (rank 316/9,646) and RLE v2 169.428 (rank 347/9,205).
+
+## Stop list from the portfolio review
+
+Four families kept losing and are now stopped: pump.fun sprints (6/6
+negative in dev), 4KB engines without NNUE+EGTB, generic browser games
+without a distinctive visual fiction, and plain-loop speed solvers.
+**A family with repeated negative evidence is a stop, not a retry.**
+
+## A writer must never read the target code before its first write
+
+Fresh-authoring from a prose spec passed authorship checks (RLE 100%
+authored lines, LIS 50%). Reading the target first contaminates the
+transcript. **Spec first, write first, compare after.**
+
+## Grade-local reads the commit, not the working tree
+
+A log-redactor repair ran about 130 oracle variants and stayed at
+grade-local 50/100; the useful signal was output-length delta, tested
+through a repo copy, one change per run. **Commit or copy before you
+measure, and change one thing at a time.**

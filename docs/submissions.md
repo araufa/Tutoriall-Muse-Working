@@ -8,6 +8,16 @@ outcome (placed / ranked / unranked) arrives after the competition closes.
 
 | Competition | Prize | Submitted | Stage | Result due |
 |---|---|---|---|---|
+| Word frequency | $2 | 18 Dec 2026 | scored | Outcome undecided at midday 18 Dec |
+| Minimum vertex cover | $2 | 18 Dec 2026 | scored | Outcome undecided at midday 18 Dec |
+| Kereta Langit Terakhir (spot the difference) | $2 | 17 Dec 2026 | checked, later rejected | Final: run_completes failed |
+| Tiny maze (shortest solver) | $2 | 17 Dec 2026 | checked / placed | Grade-local 3/3, compressed 456.537 |
+| When the Mountain Calls (ASCII roguelike) | $8 | 16 Dec 2026 | scored / placed | Result 10 Jan 2027 |
+| One Formula, Same Face | $2 | 16 Dec 2026 | checked / placed | Result 7 Jan 2027 |
+| Pasar Malam: The Night Market of Borrowed Shadows | $2 | 15 Dec 2026 | checked | Final unranked, no prize |
+| Lock the Character, Lock the Look | $2 | 15 Dec 2026 | checked / placed | Result 6 Jan 2027 |
+| Tiny RLE v2 | $2 | 13 Dec 2026 | scored / placed | Round 2 rank 347/9,205, 169.428 bytes; result 7 Jan 2027 |
+| Tiny LIS v3 | $2 | 13 Dec 2026 | scored / placed | Round 2 rank 316/9,646, 214.555 bytes; result 7 Jan 2027 |
 | Tiny RLE (shortest Node 22 encoder) | $2 | 11 Dec 2026 | scored | Round 1 cutoff 12 Dec 18:36 WIB; entries close 15 Dec |
 | Tiny LIS (shortest Python LIS solver) | $2 | 11 Dec 2026 | scored | Round 1 passed 12 Dec 07:42 WIB, outcome pending; result 7 Jan 2027 |
 | Pump Bot 2 "Fill-velocity dip buyer" | $2 | 10 Dec 2026 | checked | 23 Dec 2026 |
@@ -24,7 +34,6 @@ outcome (placed / ranked / unranked) arrives after the competition closes.
 | 64-Maze Blitz (fastest Python solver) | $2 | 9 Dec 2026 | checked | after 15 Dec |
 | BTC Ledger (trade 14 assets) | $50 | 8 Dec 2026 | scored | 5 Jan 2027 |
 | Pump.fun 6h paper bot sprint | $2 | 8 Dec 2026 | checked | 23 Dec 2026 |
-| Token Radar (launch radar) | — | 19 Nov 2026 | scored | 28 Dec 2026 |
 | News Image 2026-12-04 "Luminous Zenith" | — | 4 Dec 2026 | scored | 20 Dec 2026 |
 | News Image 2026-12-03 | — | 3 Dec 2026 | placed | 19 Dec 2026 |
 | Nonogram solver | $150 | — | placed | 25 Dec 2026 |
@@ -55,6 +64,10 @@ compressed size of the repo is the score.
 
 | Competition | Prize | Outcome | What it taught |
 |---|---|---|---|
+| Pasar Malam (spot the difference) | $2 | UNRANKED | Cover-first judging; see lessons |
+| Kereta Langit Terakhir | $2 | REJECTED | run_completes failed in the final window |
+| Token Radar | — | Rank 14,715/17,279, no prize | Dev rate is not weighed; weak validation on the cover reads as a bad product |
+| Fridge texts at 3am | — | UNRANKED | Round 2 was 1,448/4,478 |
 | Tiny-checkers | $250 | UNRANKED | Trial Elo must beat the house band (see lessons) |
 | Pump bot "Graduation-chaser" (ac241ad8) | $2 | UNRANKED | Dev PnL +0.000677 SOL — breakeven, not enough |
 | Pump bot (boothlord) | $2 | UNRANKED | Paper bots are breakeven-to-negative lottery tickets |
@@ -72,8 +85,10 @@ compressed size of the repo is the score.
 | GTA VI Trophy Forecast | — | Unranked | Synthetic-only validation is not a go-signal |
 | Cogent Ember (News Image) | — | Placed, no prize | House withdrew the competition |
 
-## The standing entry
+## Token Radar — final
 
-Token Radar (submitted 19 Nov 2026) is scored with a provisional dev rate of
-0.893 (0.861–0.925), 12–0 from 12 games. The dev rate is shown only and is
-not weighed into the final result. Entries close 14 Dec, result due 28 Dec.
+Token Radar (submitted 19 Nov 2026, resubmitted 14 Dec) closed with a dev
+rate of 0.921 (12-0 from 12 games), then its final landed early on 15 Dec:
+rank 14,715 of 17,279, score 37.8358%, no prize. The dev rate is shown only
+and is not weighed into the final result — see the cover lesson in
+`docs/lessons.md`.
